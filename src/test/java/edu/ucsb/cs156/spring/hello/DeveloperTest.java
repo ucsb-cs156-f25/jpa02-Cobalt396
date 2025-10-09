@@ -36,7 +36,7 @@ public class DeveloperTest {
         assertEquals("f25-10", t.getName());
     }
 
-    @Test
+    @Test   
     public void getTeam_returns_correct_names() {
         Team t = Developer.getTeam();
         assertTrue(t.getMembers().contains("Sarah Y."), "Team should contain Sarah Y.");
@@ -46,8 +46,5 @@ public class DeveloperTest {
         assertTrue(t.getMembers().contains("Saanvi P."), "Team should contain Saanvi P.");
         assertTrue(t.getMembers().contains("Charlie N."), "Team should contain Charlie N.");
     }
-
-    // TODO: Add additional tests as needed to get to 100% jacoco line coverage, and
-    // 100% mutation coverage (all mutants timed out or killed)
 
 }
