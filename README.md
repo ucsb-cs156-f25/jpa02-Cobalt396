@@ -1,6 +1,6 @@
 # jpa02-Cobalt396
 
-Repo: https://ucsb-cs156-f25/jpa02-Cobalt396
+Repo: https://github.com/ucsb-cs156-f25/jpa02-Cobalt396
 
 Deployed at: https://jpa02-cobalt396.dokku-10.cs.ucsb.edu/
 
